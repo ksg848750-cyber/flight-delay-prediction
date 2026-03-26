@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Delay Prediction System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container py-5">
+        <header class="text-center mb-5">
+            <h1 class="display-4 fw-bold text-gradient">Flight Delay Predictor</h1>
+            <p class="lead text-muted">Intelligent machine learning powered delay forecasting</p>
+        </header>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                    <div class="card-body p-5">
+                        {% if error %}
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            {{ error }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                        {% endif %}
+
+                        <form action="/predict" method="POST" id="predictionForm">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">From Airport</label>
+                                    <select name="from_airport" id="from_airport" class="form-select form-select-lg" required>
+                                        <option value="" disabled selected>Select Origin</option>
+                                        {% for airport in airports %}
+                                        <option value="{{ airport }}">{{ airport }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">To Airport</label>
+                                    <select name="to_airport" id="to_airport" class="form-select form-select-lg" required>
+                                        <option value="" disabled selected>Select Destination</option>
+                                        {% for airport in airports %}
+                                        <option value="{{ airport }}">{{ airport }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                                <div class="col-md-12">
+                                    <label class="form-label fw-semibold">Airline</label>
+                                    <select name="airline" class="form-select form-select-lg" required>
+                                        <option value="" disabled selected>Select Airline</option>
+                                        {% for airline in airlines %}
+                                        <option value="{{ airline }}">{{ airline }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Travel Date</label>
+                                    <input type="date" name="date" class="form-control form-control-lg" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Scheduled Departure</label>
+                                    <input type="time" name="time" class="form-control form-control-lg" required>
+                                </div>
+                                <div class="col-12 mt-3" id="validationAlert" style="display: none;">
+                                    <div class="alert alert-warning py-2 small mb-0">
+                                        Departure and Arrival airports must be different.
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-5 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold shadow" id="predictBtn">
+                                        Predict Delay
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 mt-5">
+        <p class="text-muted mb-0">Powered by Flask & Random Forest &copy; 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const form = document.getElementById('predictionForm');
+        const fromSelect = document.getElementById('from_airport');
+        const toSelect = document.getElementById('to_airport');
+        const validationAlert = document.getElementById('validationAlert');
+        const predictBtn = document.getElementById('predictBtn');
+
+        function validate() {
+            if (fromSelect.value && toSelect.value && fromSelect.value === toSelect.value) {
+                validationAlert.style.display = 'block';
+                predictBtn.disabled = true;
+                return false;
+            } else {
+                validationAlert.style.display = 'none';
+                predictBtn.disabled = false;
+                return true;
+            }
+        }
+
+        fromSelect.addEventListener('change', validate);
+        toSelect.addEventListener('change', validate);
+
+        form.addEventListener('submit', function(e) {
+            if (!validate()) {
+                e.preventDefault();
+            }
+        });
+
+        // Set min date to today
+        const dateInput = document.querySelector('input[type="date"]');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+    </script>
+</body>
+</html>

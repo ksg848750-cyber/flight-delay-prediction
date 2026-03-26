@@ -1,0 +1,1231 @@
+{
+    "route_distance": {
+        "BLR_BOM": 848.0,
+        "BLR_DEL": 1736.0,
+        "BOM_DEL": 1138.0,
+        "CCU_DEL": 1312.0,
+        "DEL_HYD": 1244.0
+    },
+    "airline_stats": {
+        "Air Asia": {
+            "Airline Rating": 0.5,
+            "Market Share": 6.487386018237082,
+            "OTP Index": 85.55113981762916,
+            "Passenger Load Factor": 85.27933130699088
+        },
+        "Air India": {
+            "Airline Rating": 0.5,
+            "Market Share": 12.014488286066584,
+            "OTP Index": 64.18014796547473,
+            "Passenger Load Factor": 81.1695437731196
+        },
+        "Go Air": {
+            "Airline Rating": 0.3,
+            "Market Share": 10.676606425702811,
+            "OTP Index": 87.54738955823292,
+            "Passenger Load Factor": 89.02128514056224
+        },
+        "Indigo": {
+            "Airline Rating": 0.7,
+            "Market Share": 47.49363434492968,
+            "OTP Index": 81.29124105600789,
+            "Passenger Load Factor": 87.6727855909203
+        },
+        "SpiceJet": {
+            "Airline Rating": 0.4000000000000001,
+            "Market Share": 16.048958333333335,
+            "OTP Index": 76.36197916666667,
+            "Passenger Load Factor": 91.73645833333335
+        },
+        "Spicejet": {
+            "Airline Rating": 0.4,
+            "Market Share": 16.156517412935326,
+            "OTP Index": 76.56885572139304,
+            "Passenger Load Factor": 91.98029850746268
+        },
+        "Vistara": {
+            "Airline Rating": 0.8,
+            "Market Share": 5.822425032594524,
+            "OTP Index": 82.81525423728814,
+            "Passenger Load Factor": 82.7651890482399
+        }
+    },
+    "airport_stats": {
+        "BLR": 0.9,
+        "BOM": 0.9,
+        "CCU": 0.86,
+        "DEL": 0.88
+    },
+    "weather_stats": {
+        "1_0": {
+            "weather__hourly__windspeedKmph": 10.952380952380953,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 68.76190476190476,
+            "weather__hourly__visibility": 9.714285714285714,
+            "weather__hourly__pressure": 1013.2619047619048,
+            "weather__hourly__cloudcover": 18.952380952380953
+        },
+        "1_1": {
+            "weather__hourly__windspeedKmph": 9.228571428571428,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 69.0,
+            "weather__hourly__visibility": 9.571428571428571,
+            "weather__hourly__pressure": 1013.4857142857143,
+            "weather__hourly__cloudcover": 28.057142857142857
+        },
+        "1_2": {
+            "weather__hourly__windspeedKmph": 10.043478260869565,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 77.6086956521739,
+            "weather__hourly__visibility": 9.391304347826088,
+            "weather__hourly__pressure": 1012.5652173913044,
+            "weather__hourly__cloudcover": 36.26086956521739
+        },
+        "1_3": {
+            "weather__hourly__windspeedKmph": 9.833333333333334,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 60.0,
+            "weather__hourly__visibility": 9.944444444444445,
+            "weather__hourly__pressure": 1013.3888888888889,
+            "weather__hourly__cloudcover": 9.0
+        },
+        "1_4": {
+            "weather__hourly__windspeedKmph": 9.150943396226415,
+            "weather__hourly__precipMM": 0.018867924528301886,
+            "weather__hourly__humidity": 71.83018867924528,
+            "weather__hourly__visibility": 9.471698113207546,
+            "weather__hourly__pressure": 1013.2075471698113,
+            "weather__hourly__cloudcover": 34.660377358490564
+        },
+        "1_5": {
+            "weather__hourly__windspeedKmph": 9.972222222222221,
+            "weather__hourly__precipMM": 0.009259259259259259,
+            "weather__hourly__humidity": 76.76851851851852,
+            "weather__hourly__visibility": 9.416666666666666,
+            "weather__hourly__pressure": 1012.7685185185185,
+            "weather__hourly__cloudcover": 37.629629629629626
+        },
+        "1_6": {
+            "weather__hourly__windspeedKmph": 9.67065868263473,
+            "weather__hourly__precipMM": 0.011976047904191617,
+            "weather__hourly__humidity": 67.79640718562874,
+            "weather__hourly__visibility": 9.616766467065869,
+            "weather__hourly__pressure": 1013.5508982035929,
+            "weather__hourly__cloudcover": 29.431137724550897
+        },
+        "1_7": {
+            "weather__hourly__windspeedKmph": 9.921052631578947,
+            "weather__hourly__precipMM": 0.019736842105263157,
+            "weather__hourly__humidity": 68.71710526315789,
+            "weather__hourly__visibility": 9.56578947368421,
+            "weather__hourly__pressure": 1013.4144736842105,
+            "weather__hourly__cloudcover": 31.342105263157894
+        },
+        "1_8": {
+            "weather__hourly__windspeedKmph": 10.61111111111111,
+            "weather__hourly__precipMM": 0.006172839506172839,
+            "weather__hourly__humidity": 71.41975308641975,
+            "weather__hourly__visibility": 9.561728395061728,
+            "weather__hourly__pressure": 1013.074074074074,
+            "weather__hourly__cloudcover": 33.53703703703704
+        },
+        "1_9": {
+            "weather__hourly__windspeedKmph": 10.35,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 68.68,
+            "weather__hourly__visibility": 9.49,
+            "weather__hourly__pressure": 1014.0,
+            "weather__hourly__cloudcover": 37.16
+        },
+        "1_10": {
+            "weather__hourly__windspeedKmph": 9.925925925925926,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 65.80740740740741,
+            "weather__hourly__visibility": 9.562962962962963,
+            "weather__hourly__pressure": 1014.2518518518518,
+            "weather__hourly__cloudcover": 31.340740740740742
+        },
+        "1_11": {
+            "weather__hourly__windspeedKmph": 10.732394366197184,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 76.54929577464789,
+            "weather__hourly__visibility": 9.338028169014084,
+            "weather__hourly__pressure": 1012.8591549295775,
+            "weather__hourly__cloudcover": 43.53521126760563
+        },
+        "1_12": {
+            "weather__hourly__windspeedKmph": 10.805555555555555,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 61.97222222222222,
+            "weather__hourly__visibility": 9.63888888888889,
+            "weather__hourly__pressure": 1013.5833333333334,
+            "weather__hourly__cloudcover": 26.083333333333332
+        },
+        "1_13": {
+            "weather__hourly__windspeedKmph": 11.90625,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 63.453125,
+            "weather__hourly__visibility": 9.59375,
+            "weather__hourly__pressure": 1013.3125,
+            "weather__hourly__cloudcover": 30.84375
+        },
+        "1_14": {
+            "weather__hourly__windspeedKmph": 12.030303030303031,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 55.484848484848484,
+            "weather__hourly__visibility": 9.651515151515152,
+            "weather__hourly__pressure": 1013.3939393939394,
+            "weather__hourly__cloudcover": 26.772727272727273
+        },
+        "1_15": {
+            "weather__hourly__windspeedKmph": 13.8125,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 56.8375,
+            "weather__hourly__visibility": 9.6875,
+            "weather__hourly__pressure": 1012.2625,
+            "weather__hourly__cloudcover": 22.7
+        },
+        "1_16": {
+            "weather__hourly__windspeedKmph": 12.735849056603774,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 67.0,
+            "weather__hourly__visibility": 9.547169811320755,
+            "weather__hourly__pressure": 1012.4528301886793,
+            "weather__hourly__cloudcover": 30.32075471698113
+        },
+        "1_17": {
+            "weather__hourly__windspeedKmph": 13.117117117117116,
+            "weather__hourly__precipMM": 0.009009009009009009,
+            "weather__hourly__humidity": 65.88288288288288,
+            "weather__hourly__visibility": 9.531531531531531,
+            "weather__hourly__pressure": 1012.2342342342342,
+            "weather__hourly__cloudcover": 32.9009009009009
+        },
+        "1_18": {
+            "weather__hourly__windspeedKmph": 14.206611570247935,
+            "weather__hourly__precipMM": 0.008264462809917356,
+            "weather__hourly__humidity": 65.1900826446281,
+            "weather__hourly__visibility": 9.652892561983471,
+            "weather__hourly__pressure": 1012.7520661157025,
+            "weather__hourly__cloudcover": 26.75206611570248
+        },
+        "1_19": {
+            "weather__hourly__windspeedKmph": 12.087378640776699,
+            "weather__hourly__precipMM": 0.019417475728155338,
+            "weather__hourly__humidity": 71.4368932038835,
+            "weather__hourly__visibility": 9.446601941747574,
+            "weather__hourly__pressure": 1012.504854368932,
+            "weather__hourly__cloudcover": 35.320388349514566
+        },
+        "1_20": {
+            "weather__hourly__windspeedKmph": 12.376884422110553,
+            "weather__hourly__precipMM": 0.01507537688442211,
+            "weather__hourly__humidity": 61.663316582914575,
+            "weather__hourly__visibility": 9.72361809045226,
+            "weather__hourly__pressure": 1013.4120603015075,
+            "weather__hourly__cloudcover": 22.57788944723618
+        },
+        "1_21": {
+            "weather__hourly__windspeedKmph": 11.44578313253012,
+            "weather__hourly__precipMM": 0.012048192771084338,
+            "weather__hourly__humidity": 70.53614457831326,
+            "weather__hourly__visibility": 9.560240963855422,
+            "weather__hourly__pressure": 1013.4759036144578,
+            "weather__hourly__cloudcover": 32.68072289156626
+        },
+        "1_22": {
+            "weather__hourly__windspeedKmph": 11.716216216216216,
+            "weather__hourly__precipMM": 0.02702702702702703,
+            "weather__hourly__humidity": 78.89189189189189,
+            "weather__hourly__visibility": 9.31081081081081,
+            "weather__hourly__pressure": 1012.6351351351351,
+            "weather__hourly__cloudcover": 43.08108108108108
+        },
+        "1_23": {
+            "weather__hourly__windspeedKmph": 10.507042253521126,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 80.45070422535211,
+            "weather__hourly__visibility": 9.23943661971831,
+            "weather__hourly__pressure": 1012.6338028169014,
+            "weather__hourly__cloudcover": 46.2112676056338
+        },
+        "2_6": {
+            "weather__hourly__windspeedKmph": 14.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 86.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1015.0,
+            "weather__hourly__cloudcover": 22.0
+        },
+        "2_9": {
+            "weather__hourly__windspeedKmph": 7.666666666666667,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 56.0,
+            "weather__hourly__visibility": 13.333333333333334,
+            "weather__hourly__pressure": 1015.0,
+            "weather__hourly__cloudcover": 7.666666666666667
+        },
+        "2_21": {
+            "weather__hourly__windspeedKmph": 17.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 57.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1018.0,
+            "weather__hourly__cloudcover": 6.0
+        },
+        "2_22": {
+            "weather__hourly__windspeedKmph": 7.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 34.5,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1017.5,
+            "weather__hourly__cloudcover": 0.0
+        },
+        "2_23": {
+            "weather__hourly__windspeedKmph": 14.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 84.0,
+            "weather__hourly__visibility": 12.0,
+            "weather__hourly__pressure": 1015.0,
+            "weather__hourly__cloudcover": 76.0
+        },
+        "3_0": {
+            "weather__hourly__windspeedKmph": 18.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 44.5,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1011.5,
+            "weather__hourly__cloudcover": 5.5
+        },
+        "3_1": {
+            "weather__hourly__windspeedKmph": 11.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 52.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1010.0,
+            "weather__hourly__cloudcover": 20.5
+        },
+        "3_6": {
+            "weather__hourly__windspeedKmph": 10.318181818181818,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 61.18181818181818,
+            "weather__hourly__visibility": 11.818181818181818,
+            "weather__hourly__pressure": 1010.7272727272727,
+            "weather__hourly__cloudcover": 1.7727272727272727
+        },
+        "3_7": {
+            "weather__hourly__windspeedKmph": 11.5,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 62.3,
+            "weather__hourly__visibility": 12.3,
+            "weather__hourly__pressure": 1010.9,
+            "weather__hourly__cloudcover": 5.2
+        },
+        "3_9": {
+            "weather__hourly__windspeedKmph": 10.045454545454545,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 45.68181818181818,
+            "weather__hourly__visibility": 12.727272727272727,
+            "weather__hourly__pressure": 1012.7272727272727,
+            "weather__hourly__cloudcover": 1.8181818181818181
+        },
+        "3_13": {
+            "weather__hourly__windspeedKmph": 13.8,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 24.0,
+            "weather__hourly__visibility": 16.0,
+            "weather__hourly__pressure": 1010.6,
+            "weather__hourly__cloudcover": 6.8
+        },
+        "3_14": {
+            "weather__hourly__windspeedKmph": 12.833333333333334,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 45.833333333333336,
+            "weather__hourly__visibility": 11.666666666666666,
+            "weather__hourly__pressure": 1012.3333333333334,
+            "weather__hourly__cloudcover": 0.5
+        },
+        "3_15": {
+            "weather__hourly__windspeedKmph": 21.5,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 45.0,
+            "weather__hourly__visibility": 11.666666666666666,
+            "weather__hourly__pressure": 1010.0,
+            "weather__hourly__cloudcover": 0.16666666666666666
+        },
+        "3_16": {
+            "weather__hourly__windspeedKmph": 12.7,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 19.7,
+            "weather__hourly__visibility": 13.0,
+            "weather__hourly__pressure": 1009.7,
+            "weather__hourly__cloudcover": 9.3
+        },
+        "3_18": {
+            "weather__hourly__windspeedKmph": 17.38095238095238,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 35.285714285714285,
+            "weather__hourly__visibility": 12.857142857142858,
+            "weather__hourly__pressure": 1010.0952380952381,
+            "weather__hourly__cloudcover": 3.1904761904761907
+        },
+        "3_21": {
+            "weather__hourly__windspeedKmph": 14.692307692307692,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 34.53846153846154,
+            "weather__hourly__visibility": 12.307692307692308,
+            "weather__hourly__pressure": 1012.1538461538462,
+            "weather__hourly__cloudcover": 9.846153846153847
+        },
+        "3_22": {
+            "weather__hourly__windspeedKmph": 16.545454545454547,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 28.90909090909091,
+            "weather__hourly__visibility": 13.636363636363637,
+            "weather__hourly__pressure": 1011.7272727272727,
+            "weather__hourly__cloudcover": 5.636363636363637
+        },
+        "3_23": {
+            "weather__hourly__windspeedKmph": 15.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 33.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1011.0,
+            "weather__hourly__cloudcover": 9.0
+        },
+        "4_3": {
+            "weather__hourly__windspeedKmph": 14.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 68.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1011.0,
+            "weather__hourly__cloudcover": 2.0
+        },
+        "4_5": {
+            "weather__hourly__windspeedKmph": 9.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 68.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1009.0,
+            "weather__hourly__cloudcover": 3.0
+        },
+        "4_6": {
+            "weather__hourly__windspeedKmph": 7.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 10.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 998.0,
+            "weather__hourly__cloudcover": 0.0
+        },
+        "4_17": {
+            "weather__hourly__windspeedKmph": 11.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 65.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1008.0,
+            "weather__hourly__cloudcover": 5.0
+        },
+        "4_20": {
+            "weather__hourly__windspeedKmph": 24.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 54.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1007.0,
+            "weather__hourly__cloudcover": 4.0
+        },
+        "5_1": {
+            "weather__hourly__windspeedKmph": 11.5,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 78.625,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1008.875,
+            "weather__hourly__cloudcover": 8.0
+        },
+        "5_10": {
+            "weather__hourly__windspeedKmph": 9.1,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 70.8,
+            "weather__hourly__visibility": 9.9,
+            "weather__hourly__pressure": 1011.1,
+            "weather__hourly__cloudcover": 19.3
+        },
+        "5_17": {
+            "weather__hourly__windspeedKmph": 19.470588235294116,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 42.470588235294116,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1004.3529411764706,
+            "weather__hourly__cloudcover": 2.8823529411764706
+        },
+        "5_21": {
+            "weather__hourly__windspeedKmph": 18.5,
+            "weather__hourly__precipMM": 7.25,
+            "weather__hourly__humidity": 66.0,
+            "weather__hourly__visibility": 7.25,
+            "weather__hourly__pressure": 1005.75,
+            "weather__hourly__cloudcover": 67.25
+        },
+        "5_22": {
+            "weather__hourly__windspeedKmph": 15.272727272727273,
+            "weather__hourly__precipMM": 2.909090909090909,
+            "weather__hourly__humidity": 58.54545454545455,
+            "weather__hourly__visibility": 8.727272727272727,
+            "weather__hourly__pressure": 1006.9090909090909,
+            "weather__hourly__cloudcover": 49.90909090909091
+        },
+        "6_1": {
+            "weather__hourly__windspeedKmph": 12.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 82.5,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1006.5,
+            "weather__hourly__cloudcover": 54.5
+        },
+        "6_9": {
+            "weather__hourly__windspeedKmph": 15.666666666666666,
+            "weather__hourly__precipMM": 4.777777777777778,
+            "weather__hourly__humidity": 77.33333333333333,
+            "weather__hourly__visibility": 7.444444444444445,
+            "weather__hourly__pressure": 1005.5555555555555,
+            "weather__hourly__cloudcover": 66.33333333333333
+        },
+        "6_17": {
+            "weather__hourly__windspeedKmph": 6.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 40.0,
+            "weather__hourly__visibility": 9.0,
+            "weather__hourly__pressure": 1017.0,
+            "weather__hourly__cloudcover": 25.0
+        },
+        "6_21": {
+            "weather__hourly__windspeedKmph": 15.6,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 48.0,
+            "weather__hourly__visibility": 9.8,
+            "weather__hourly__pressure": 1013.4,
+            "weather__hourly__cloudcover": 17.2
+        },
+        "6_22": {
+            "weather__hourly__windspeedKmph": 19.0,
+            "weather__hourly__precipMM": 0.5,
+            "weather__hourly__humidity": 53.0,
+            "weather__hourly__visibility": 13.0,
+            "weather__hourly__pressure": 999.5,
+            "weather__hourly__cloudcover": 33.5
+        },
+        "6_23": {
+            "weather__hourly__windspeedKmph": 11.5,
+            "weather__hourly__precipMM": 3.5,
+            "weather__hourly__humidity": 46.5,
+            "weather__hourly__visibility": 8.5,
+            "weather__hourly__pressure": 1002.5,
+            "weather__hourly__cloudcover": 26.0
+        },
+        "7_9": {
+            "weather__hourly__windspeedKmph": 23.545454545454547,
+            "weather__hourly__precipMM": 6.0,
+            "weather__hourly__humidity": 80.81818181818181,
+            "weather__hourly__visibility": 6.7272727272727275,
+            "weather__hourly__pressure": 1004.7272727272727,
+            "weather__hourly__cloudcover": 77.63636363636364
+        },
+        "7_16": {
+            "weather__hourly__windspeedKmph": 7.6,
+            "weather__hourly__precipMM": 0.2,
+            "weather__hourly__humidity": 32.8,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1000.0,
+            "weather__hourly__cloudcover": 41.2
+        },
+        "7_20": {
+            "weather__hourly__windspeedKmph": 22.454545454545453,
+            "weather__hourly__precipMM": 2.1818181818181817,
+            "weather__hourly__humidity": 67.72727272727273,
+            "weather__hourly__visibility": 8.909090909090908,
+            "weather__hourly__pressure": 1007.1818181818181,
+            "weather__hourly__cloudcover": 62.27272727272727
+        },
+        "8_1": {
+            "weather__hourly__windspeedKmph": 17.0,
+            "weather__hourly__precipMM": 1.5,
+            "weather__hourly__humidity": 88.5,
+            "weather__hourly__visibility": 9.0,
+            "weather__hourly__pressure": 1010.5,
+            "weather__hourly__cloudcover": 66.5
+        },
+        "8_4": {
+            "weather__hourly__windspeedKmph": 22.571428571428573,
+            "weather__hourly__precipMM": 0.5714285714285714,
+            "weather__hourly__humidity": 85.0,
+            "weather__hourly__visibility": 9.571428571428571,
+            "weather__hourly__pressure": 1007.7142857142857,
+            "weather__hourly__cloudcover": 52.285714285714285
+        },
+        "8_6": {
+            "weather__hourly__windspeedKmph": 16.833333333333332,
+            "weather__hourly__precipMM": 2.1666666666666665,
+            "weather__hourly__humidity": 79.75,
+            "weather__hourly__visibility": 8.5,
+            "weather__hourly__pressure": 1004.9166666666666,
+            "weather__hourly__cloudcover": 66.0
+        },
+        "8_7": {
+            "weather__hourly__windspeedKmph": 16.5,
+            "weather__hourly__precipMM": 2.3333333333333335,
+            "weather__hourly__humidity": 79.5,
+            "weather__hourly__visibility": 8.166666666666666,
+            "weather__hourly__pressure": 1005.0,
+            "weather__hourly__cloudcover": 63.333333333333336
+        },
+        "8_8": {
+            "weather__hourly__windspeedKmph": 19.083333333333332,
+            "weather__hourly__precipMM": 1.1666666666666667,
+            "weather__hourly__humidity": 81.83333333333333,
+            "weather__hourly__visibility": 9.083333333333334,
+            "weather__hourly__pressure": 1006.8333333333334,
+            "weather__hourly__cloudcover": 57.25
+        },
+        "8_10": {
+            "weather__hourly__windspeedKmph": 16.833333333333332,
+            "weather__hourly__precipMM": 0.08333333333333333,
+            "weather__hourly__humidity": 64.75,
+            "weather__hourly__visibility": 9.833333333333334,
+            "weather__hourly__pressure": 1005.5833333333334,
+            "weather__hourly__cloudcover": 47.166666666666664
+        },
+        "8_13": {
+            "weather__hourly__windspeedKmph": 25.571428571428573,
+            "weather__hourly__precipMM": 0.14285714285714285,
+            "weather__hourly__humidity": 62.0,
+            "weather__hourly__visibility": 9.857142857142858,
+            "weather__hourly__pressure": 1008.0,
+            "weather__hourly__cloudcover": 52.285714285714285
+        },
+        "8_18": {
+            "weather__hourly__windspeedKmph": 22.666666666666668,
+            "weather__hourly__precipMM": 1.0,
+            "weather__hourly__humidity": 76.5,
+            "weather__hourly__visibility": 9.5,
+            "weather__hourly__pressure": 1003.5,
+            "weather__hourly__cloudcover": 46.0
+        },
+        "8_21": {
+            "weather__hourly__windspeedKmph": 22.333333333333332,
+            "weather__hourly__precipMM": 1.6666666666666667,
+            "weather__hourly__humidity": 78.0,
+            "weather__hourly__visibility": 9.0,
+            "weather__hourly__pressure": 1004.3333333333334,
+            "weather__hourly__cloudcover": 59.166666666666664
+        },
+        "9_0": {
+            "weather__hourly__windspeedKmph": 6.0,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 59.0,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 999.0,
+            "weather__hourly__cloudcover": 4.0
+        },
+        "9_3": {
+            "weather__hourly__windspeedKmph": 29.0,
+            "weather__hourly__precipMM": 5.0,
+            "weather__hourly__humidity": 81.0,
+            "weather__hourly__visibility": 7.0,
+            "weather__hourly__pressure": 1005.0,
+            "weather__hourly__cloudcover": 77.0
+        },
+        "9_4": {
+            "weather__hourly__windspeedKmph": 10.8,
+            "weather__hourly__precipMM": 0.2,
+            "weather__hourly__humidity": 68.0,
+            "weather__hourly__visibility": 9.8,
+            "weather__hourly__pressure": 1012.6,
+            "weather__hourly__cloudcover": 40.6
+        },
+        "9_6": {
+            "weather__hourly__windspeedKmph": 15.107142857142858,
+            "weather__hourly__precipMM": 2.5714285714285716,
+            "weather__hourly__humidity": 84.39285714285714,
+            "weather__hourly__visibility": 8.214285714285714,
+            "weather__hourly__pressure": 1008.3928571428571,
+            "weather__hourly__cloudcover": 69.60714285714286
+        },
+        "9_7": {
+            "weather__hourly__windspeedKmph": 21.5,
+            "weather__hourly__precipMM": 7.0,
+            "weather__hourly__humidity": 83.0,
+            "weather__hourly__visibility": 5.5,
+            "weather__hourly__pressure": 1004.0,
+            "weather__hourly__cloudcover": 83.5
+        },
+        "9_8": {
+            "weather__hourly__windspeedKmph": 14.555555555555555,
+            "weather__hourly__precipMM": 3.111111111111111,
+            "weather__hourly__humidity": 74.77777777777777,
+            "weather__hourly__visibility": 8.222222222222221,
+            "weather__hourly__pressure": 1009.4444444444445,
+            "weather__hourly__cloudcover": 62.22222222222222
+        },
+        "9_9": {
+            "weather__hourly__windspeedKmph": 22.9,
+            "weather__hourly__precipMM": 4.3,
+            "weather__hourly__humidity": 81.1,
+            "weather__hourly__visibility": 7.4,
+            "weather__hourly__pressure": 1007.2,
+            "weather__hourly__cloudcover": 78.0
+        },
+        "9_10": {
+            "weather__hourly__windspeedKmph": 9.555555555555555,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 46.888888888888886,
+            "weather__hourly__visibility": 12.222222222222221,
+            "weather__hourly__pressure": 1014.6666666666666,
+            "weather__hourly__cloudcover": 25.22222222222222
+        },
+        "9_12": {
+            "weather__hourly__windspeedKmph": 18.9,
+            "weather__hourly__precipMM": 0.4,
+            "weather__hourly__humidity": 60.6,
+            "weather__hourly__visibility": 10.8,
+            "weather__hourly__pressure": 1009.9,
+            "weather__hourly__cloudcover": 52.2
+        },
+        "9_13": {
+            "weather__hourly__windspeedKmph": 18.0,
+            "weather__hourly__precipMM": 0.07142857142857142,
+            "weather__hourly__humidity": 64.21428571428571,
+            "weather__hourly__visibility": 10.642857142857142,
+            "weather__hourly__pressure": 1010.2857142857143,
+            "weather__hourly__cloudcover": 47.142857142857146
+        },
+        "9_14": {
+            "weather__hourly__windspeedKmph": 18.0,
+            "weather__hourly__precipMM": 2.0,
+            "weather__hourly__humidity": 68.0,
+            "weather__hourly__visibility": 9.0,
+            "weather__hourly__pressure": 1005.0,
+            "weather__hourly__cloudcover": 62.0
+        },
+        "9_18": {
+            "weather__hourly__windspeedKmph": 26.5,
+            "weather__hourly__precipMM": 2.25,
+            "weather__hourly__humidity": 81.0,
+            "weather__hourly__visibility": 8.5,
+            "weather__hourly__pressure": 1003.5,
+            "weather__hourly__cloudcover": 67.75
+        },
+        "9_19": {
+            "weather__hourly__windspeedKmph": 10.5,
+            "weather__hourly__precipMM": 3.0833333333333335,
+            "weather__hourly__humidity": 73.66666666666667,
+            "weather__hourly__visibility": 7.75,
+            "weather__hourly__pressure": 1008.8333333333334,
+            "weather__hourly__cloudcover": 75.16666666666667
+        },
+        "9_21": {
+            "weather__hourly__windspeedKmph": 27.75,
+            "weather__hourly__precipMM": 4.75,
+            "weather__hourly__humidity": 81.75,
+            "weather__hourly__visibility": 7.0,
+            "weather__hourly__pressure": 1004.5,
+            "weather__hourly__cloudcover": 74.25
+        },
+        "10_0": {
+            "weather__hourly__windspeedKmph": 9.5,
+            "weather__hourly__precipMM": 2.0,
+            "weather__hourly__humidity": 88.5,
+            "weather__hourly__visibility": 8.5,
+            "weather__hourly__pressure": 1012.0,
+            "weather__hourly__cloudcover": 62.5
+        },
+        "10_4": {
+            "weather__hourly__windspeedKmph": 11.2,
+            "weather__hourly__precipMM": 1.5,
+            "weather__hourly__humidity": 90.8,
+            "weather__hourly__visibility": 9.2,
+            "weather__hourly__pressure": 1010.0,
+            "weather__hourly__cloudcover": 61.3
+        },
+        "10_7": {
+            "weather__hourly__windspeedKmph": 11.0,
+            "weather__hourly__precipMM": 1.5,
+            "weather__hourly__humidity": 89.1,
+            "weather__hourly__visibility": 9.1,
+            "weather__hourly__pressure": 1011.2,
+            "weather__hourly__cloudcover": 59.7
+        },
+        "10_8": {
+            "weather__hourly__windspeedKmph": 12.222222222222221,
+            "weather__hourly__precipMM": 0.8888888888888888,
+            "weather__hourly__humidity": 83.55555555555556,
+            "weather__hourly__visibility": 9.444444444444445,
+            "weather__hourly__pressure": 1011.2222222222222,
+            "weather__hourly__cloudcover": 56.22222222222222
+        },
+        "10_9": {
+            "weather__hourly__windspeedKmph": 10.666666666666666,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 88.86666666666666,
+            "weather__hourly__visibility": 9.066666666666666,
+            "weather__hourly__pressure": 1012.0,
+            "weather__hourly__cloudcover": 53.6
+        },
+        "10_10": {
+            "weather__hourly__windspeedKmph": 14.0,
+            "weather__hourly__precipMM": 1.4545454545454546,
+            "weather__hourly__humidity": 59.90909090909091,
+            "weather__hourly__visibility": 9.0,
+            "weather__hourly__pressure": 1009.5454545454545,
+            "weather__hourly__cloudcover": 45.36363636363637
+        },
+        "10_11": {
+            "weather__hourly__windspeedKmph": 15.266666666666667,
+            "weather__hourly__precipMM": 0.13333333333333333,
+            "weather__hourly__humidity": 78.13333333333334,
+            "weather__hourly__visibility": 9.8,
+            "weather__hourly__pressure": 1011.8666666666667,
+            "weather__hourly__cloudcover": 56.13333333333333
+        },
+        "10_13": {
+            "weather__hourly__windspeedKmph": 15.80952380952381,
+            "weather__hourly__precipMM": 0.9523809523809523,
+            "weather__hourly__humidity": 60.76190476190476,
+            "weather__hourly__visibility": 9.428571428571429,
+            "weather__hourly__pressure": 1008.2857142857143,
+            "weather__hourly__cloudcover": 54.714285714285715
+        },
+        "10_15": {
+            "weather__hourly__windspeedKmph": 10.758620689655173,
+            "weather__hourly__precipMM": 1.0862068965517242,
+            "weather__hourly__humidity": 69.29310344827586,
+            "weather__hourly__visibility": 9.086206896551724,
+            "weather__hourly__pressure": 1010.4655172413793,
+            "weather__hourly__cloudcover": 52.0
+        },
+        "10_16": {
+            "weather__hourly__windspeedKmph": 7.25,
+            "weather__hourly__precipMM": 0.0,
+            "weather__hourly__humidity": 24.75,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1010.0,
+            "weather__hourly__cloudcover": 5.0
+        },
+        "10_17": {
+            "weather__hourly__windspeedKmph": 15.9,
+            "weather__hourly__precipMM": 2.7,
+            "weather__hourly__humidity": 74.2,
+            "weather__hourly__visibility": 8.4,
+            "weather__hourly__pressure": 1008.2,
+            "weather__hourly__cloudcover": 72.2
+        },
+        "10_18": {
+            "weather__hourly__windspeedKmph": 14.076923076923077,
+            "weather__hourly__precipMM": 4.153846153846154,
+            "weather__hourly__humidity": 82.92307692307692,
+            "weather__hourly__visibility": 6.615384615384615,
+            "weather__hourly__pressure": 1009.6153846153846,
+            "weather__hourly__cloudcover": 74.92307692307692
+        },
+        "10_20": {
+            "weather__hourly__windspeedKmph": 10.923076923076923,
+            "weather__hourly__precipMM": 0.7692307692307693,
+            "weather__hourly__humidity": 76.46153846153847,
+            "weather__hourly__visibility": 8.923076923076923,
+            "weather__hourly__pressure": 1009.9230769230769,
+            "weather__hourly__cloudcover": 43.15384615384615
+        },
+        "10_21": {
+            "weather__hourly__windspeedKmph": 10.857142857142858,
+            "weather__hourly__precipMM": 0.5238095238095238,
+            "weather__hourly__humidity": 81.95238095238095,
+            "weather__hourly__visibility": 9.047619047619047,
+            "weather__hourly__pressure": 1010.5238095238095,
+            "weather__hourly__cloudcover": 52.523809523809526
+        },
+        "10_22": {
+            "weather__hourly__windspeedKmph": 14.5,
+            "weather__hourly__precipMM": 3.0,
+            "weather__hourly__humidity": 90.0,
+            "weather__hourly__visibility": 8.0,
+            "weather__hourly__pressure": 1011.5,
+            "weather__hourly__cloudcover": 69.0
+        },
+        "10_23": {
+            "weather__hourly__windspeedKmph": 13.272727272727273,
+            "weather__hourly__precipMM": 2.6363636363636362,
+            "weather__hourly__humidity": 87.54545454545455,
+            "weather__hourly__visibility": 8.090909090909092,
+            "weather__hourly__pressure": 1011.6363636363636,
+            "weather__hourly__cloudcover": 65.18181818181819
+        },
+        "11_0": {
+            "weather__hourly__windspeedKmph": 13.941176470588236,
+            "weather__hourly__precipMM": 0.5,
+            "weather__hourly__humidity": 81.76470588235294,
+            "weather__hourly__visibility": 9.735294117647058,
+            "weather__hourly__pressure": 1012.7352941176471,
+            "weather__hourly__cloudcover": 45.88235294117647
+        },
+        "11_1": {
+            "weather__hourly__windspeedKmph": 11.39344262295082,
+            "weather__hourly__precipMM": 0.3114754098360656,
+            "weather__hourly__humidity": 74.88524590163935,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1012.311475409836,
+            "weather__hourly__cloudcover": 32.63934426229508
+        },
+        "11_4": {
+            "weather__hourly__windspeedKmph": 10.177631578947368,
+            "weather__hourly__precipMM": 0.10526315789473684,
+            "weather__hourly__humidity": 70.25,
+            "weather__hourly__visibility": 10.118421052631579,
+            "weather__hourly__pressure": 1011.5197368421053,
+            "weather__hourly__cloudcover": 27.763157894736842
+        },
+        "11_5": {
+            "weather__hourly__windspeedKmph": 12.31095406360424,
+            "weather__hourly__precipMM": 0.12014134275618374,
+            "weather__hourly__humidity": 78.43109540636043,
+            "weather__hourly__visibility": 9.904593639575971,
+            "weather__hourly__pressure": 1012.0247349823321,
+            "weather__hourly__cloudcover": 36.22968197879859
+        },
+        "11_6": {
+            "weather__hourly__windspeedKmph": 10.677966101694915,
+            "weather__hourly__precipMM": 0.11016949152542373,
+            "weather__hourly__humidity": 66.73728813559322,
+            "weather__hourly__visibility": 9.991525423728813,
+            "weather__hourly__pressure": 1012.4194915254237,
+            "weather__hourly__cloudcover": 28.16949152542373
+        },
+        "11_7": {
+            "weather__hourly__windspeedKmph": 10.065573770491802,
+            "weather__hourly__precipMM": 0.10655737704918032,
+            "weather__hourly__humidity": 60.528688524590166,
+            "weather__hourly__visibility": 10.0,
+            "weather__hourly__pressure": 1012.3237704918033,
+            "weather__hourly__cloudcover": 28.549180327868854
+        },
+        "11_8": {
+            "weather__hourly__windspeedKmph": 12.468992248062015,
+            "weather__hourly__precipMM": 0.12790697674418605,
+            "weather__hourly__humidity": 71.6937984496124,
+            "weather__hourly__visibility": 9.930232558139535,
+            "weather__hourly__pressure": 1012.9612403100775,
+            "weather__hourly__cloudcover": 32.2093023255814
+        },
+        "11_9": {
+            "weather__hourly__windspeedKmph": 11.476744186046512,
+            "weather__hourly__precipMM": 0.12790697674418605,
+            "weather__hourly__humidity": 54.46511627906977,
+            "weather__hourly__visibility": 9.953488372093023,
+            "weather__hourly__pressure": 1013.9186046511628,
+            "weather__hourly__cloudcover": 24.558139534883722
+        },
+        "11_10": {
+            "weather__hourly__windspeedKmph": 13.52346570397112,
+            "weather__hourly__precipMM": 0.11913357400722022,
+            "weather__hourly__humidity": 60.231046931407946,
+            "weather__hourly__visibility": 9.942238267148014,
+            "weather__hourly__pressure": 1013.5306859205776,
+            "weather__hourly__cloudcover": 28.303249097472925
+        },
+        "11_11": {
+            "weather__hourly__windspeedKmph": 15.165680473372781,
+            "weather__hourly__precipMM": 0.08875739644970414,
+            "weather__hourly__humidity": 60.857988165680474,
+            "weather__hourly__visibility": 9.970414201183432,
+            "weather__hourly__pressure": 1013.4674556213017,
+            "weather__hourly__cloudcover": 33.62721893491124
+        },
+        "11_12": {
+            "weather__hourly__windspeedKmph": 12.674418604651162,
+            "weather__hourly__precipMM": 0.2441860465116279,
+            "weather__hourly__humidity": 44.27906976744186,
+            "weather__hourly__visibility": 9.906976744186046,
+            "weather__hourly__pressure": 1011.7093023255813,
+            "weather__hourly__cloudcover": 29.13953488372093
+        },
+        "11_13": {
+            "weather__hourly__windspeedKmph": 12.833333333333334,
+            "weather__hourly__precipMM": 0.1388888888888889,
+            "weather__hourly__humidity": 45.15277777777778,
+            "weather__hourly__visibility": 9.958333333333334,
+            "weather__hourly__pressure": 1012.4305555555555,
+            "weather__hourly__cloudcover": 28.01388888888889
+        },
+        "11_14": {
+            "weather__hourly__windspeedKmph": 9.985507246376812,
+            "weather__hourly__precipMM": 0.18840579710144928,
+            "weather__hourly__humidity": 37.43478260869565,
+            "weather__hourly__visibility": 9.927536231884059,
+            "weather__hourly__pressure": 1011.072463768116,
+            "weather__hourly__cloudcover": 17.855072463768117
+        },
+        "11_15": {
+            "weather__hourly__windspeedKmph": 11.146341463414634,
+            "weather__hourly__precipMM": 0.0975609756097561,
+            "weather__hourly__humidity": 43.203252032520325,
+            "weather__hourly__visibility": 9.983739837398375,
+            "weather__hourly__pressure": 1009.7235772357724,
+            "weather__hourly__cloudcover": 14.821138211382113
+        },
+        "11_16": {
+            "weather__hourly__windspeedKmph": 14.173469387755102,
+            "weather__hourly__precipMM": 0.22448979591836735,
+            "weather__hourly__humidity": 46.38775510204081,
+            "weather__hourly__visibility": 9.806122448979592,
+            "weather__hourly__pressure": 1009.7448979591836,
+            "weather__hourly__cloudcover": 38.58163265306123
+        },
+        "11_17": {
+            "weather__hourly__windspeedKmph": 13.195833333333333,
+            "weather__hourly__precipMM": 0.21666666666666667,
+            "weather__hourly__humidity": 47.2625,
+            "weather__hourly__visibility": 9.833333333333334,
+            "weather__hourly__pressure": 1010.0625,
+            "weather__hourly__cloudcover": 31.654166666666665
+        },
+        "11_18": {
+            "weather__hourly__windspeedKmph": 13.18918918918919,
+            "weather__hourly__precipMM": 0.42567567567567566,
+            "weather__hourly__humidity": 61.310810810810814,
+            "weather__hourly__visibility": 9.662162162162161,
+            "weather__hourly__pressure": 1011.5878378378378,
+            "weather__hourly__cloudcover": 40.04054054054054
+        },
+        "11_19": {
+            "weather__hourly__windspeedKmph": 13.257261410788383,
+            "weather__hourly__precipMM": 0.4315352697095436,
+            "weather__hourly__humidity": 59.170124481327804,
+            "weather__hourly__visibility": 9.692946058091286,
+            "weather__hourly__pressure": 1011.4190871369294,
+            "weather__hourly__cloudcover": 39.489626556016596
+        },
+        "11_20": {
+            "weather__hourly__windspeedKmph": 10.843406593406593,
+            "weather__hourly__precipMM": 0.2692307692307692,
+            "weather__hourly__humidity": 54.293956043956044,
+            "weather__hourly__visibility": 9.967032967032967,
+            "weather__hourly__pressure": 1011.4093406593406,
+            "weather__hourly__cloudcover": 28.681318681318682
+        },
+        "11_21": {
+            "weather__hourly__windspeedKmph": 12.593059936908517,
+            "weather__hourly__precipMM": 0.36908517350157727,
+            "weather__hourly__humidity": 66.63091482649843,
+            "weather__hourly__visibility": 10.141955835962145,
+            "weather__hourly__pressure": 1012.8201892744479,
+            "weather__hourly__cloudcover": 37.003154574132495
+        },
+        "11_22": {
+            "weather__hourly__windspeedKmph": 14.291139240506329,
+            "weather__hourly__precipMM": 0.44936708860759494,
+            "weather__hourly__humidity": 69.40506329113924,
+            "weather__hourly__visibility": 10.094936708860759,
+            "weather__hourly__pressure": 1013.120253164557,
+            "weather__hourly__cloudcover": 44.79746835443038
+        },
+        "11_23": {
+            "weather__hourly__windspeedKmph": 14.137566137566138,
+            "weather__hourly__precipMM": 0.4603174603174603,
+            "weather__hourly__humidity": 76.05291005291005,
+            "weather__hourly__visibility": 10.02116402116402,
+            "weather__hourly__pressure": 1013.2857142857143,
+            "weather__hourly__cloudcover": 42.29100529100529
+        },
+        "12_0": {
+            "weather__hourly__windspeedKmph": 14.848484848484848,
+            "weather__hourly__precipMM": 0.30303030303030304,
+            "weather__hourly__humidity": 81.96969696969697,
+            "weather__hourly__visibility": 10.393939393939394,
+            "weather__hourly__pressure": 1013.7575757575758,
+            "weather__hourly__cloudcover": 48.09090909090909
+        },
+        "12_1": {
+            "weather__hourly__windspeedKmph": 11.904761904761905,
+            "weather__hourly__precipMM": 0.1746031746031746,
+            "weather__hourly__humidity": 71.17460317460318,
+            "weather__hourly__visibility": 10.507936507936508,
+            "weather__hourly__pressure": 1013.2380952380952,
+            "weather__hourly__cloudcover": 32.46031746031746
+        },
+        "12_4": {
+            "weather__hourly__windspeedKmph": 10.611464968152866,
+            "weather__hourly__precipMM": 0.11464968152866242,
+            "weather__hourly__humidity": 67.85987261146497,
+            "weather__hourly__visibility": 10.51592356687898,
+            "weather__hourly__pressure": 1012.6369426751593,
+            "weather__hourly__cloudcover": 29.796178343949045
+        },
+        "12_5": {
+            "weather__hourly__windspeedKmph": 12.442379182156134,
+            "weather__hourly__precipMM": 0.05204460966542751,
+            "weather__hourly__humidity": 76.99628252788104,
+            "weather__hourly__visibility": 10.453531598513012,
+            "weather__hourly__pressure": 1012.8401486988847,
+            "weather__hourly__cloudcover": 38.12639405204461
+        },
+        "12_6": {
+            "weather__hourly__windspeedKmph": 11.04564315352697,
+            "weather__hourly__precipMM": 0.14107883817427386,
+            "weather__hourly__humidity": 67.27800829875518,
+            "weather__hourly__visibility": 10.398340248962656,
+            "weather__hourly__pressure": 1013.6970954356847,
+            "weather__hourly__cloudcover": 29.560165975103736
+        },
+        "12_7": {
+            "weather__hourly__windspeedKmph": 10.134615384615385,
+            "weather__hourly__precipMM": 0.16538461538461538,
+            "weather__hourly__humidity": 61.026923076923076,
+            "weather__hourly__visibility": 10.36923076923077,
+            "weather__hourly__pressure": 1013.8692307692307,
+            "weather__hourly__cloudcover": 27.353846153846153
+        },
+        "12_8": {
+            "weather__hourly__windspeedKmph": 12.098484848484848,
+            "weather__hourly__precipMM": 0.06439393939393939,
+            "weather__hourly__humidity": 70.73863636363636,
+            "weather__hourly__visibility": 10.337121212121213,
+            "weather__hourly__pressure": 1014.060606060606,
+            "weather__hourly__cloudcover": 31.704545454545453
+        },
+        "12_9": {
+            "weather__hourly__windspeedKmph": 12.0,
+            "weather__hourly__precipMM": 0.11538461538461539,
+            "weather__hourly__humidity": 56.07692307692308,
+            "weather__hourly__visibility": 10.333333333333334,
+            "weather__hourly__pressure": 1015.0384615384615,
+            "weather__hourly__cloudcover": 27.256410256410255
+        },
+        "12_10": {
+            "weather__hourly__windspeedKmph": 13.215753424657533,
+            "weather__hourly__precipMM": 0.13356164383561644,
+            "weather__hourly__humidity": 60.18835616438356,
+            "weather__hourly__visibility": 10.219178082191782,
+            "weather__hourly__pressure": 1014.7260273972603,
+            "weather__hourly__cloudcover": 28.613013698630137
+        },
+        "12_11": {
+            "weather__hourly__windspeedKmph": 13.862857142857143,
+            "weather__hourly__precipMM": 0.045714285714285714,
+            "weather__hourly__humidity": 59.92,
+            "weather__hourly__visibility": 10.245714285714286,
+            "weather__hourly__pressure": 1014.56,
+            "weather__hourly__cloudcover": 29.12
+        },
+        "12_12": {
+            "weather__hourly__windspeedKmph": 12.663157894736843,
+            "weather__hourly__precipMM": 0.042105263157894736,
+            "weather__hourly__humidity": 41.94736842105263,
+            "weather__hourly__visibility": 10.2,
+            "weather__hourly__pressure": 1013.5052631578948,
+            "weather__hourly__cloudcover": 22.86315789473684
+        },
+        "12_13": {
+            "weather__hourly__windspeedKmph": 13.753623188405797,
+            "weather__hourly__precipMM": 0.057971014492753624,
+            "weather__hourly__humidity": 43.15942028985507,
+            "weather__hourly__visibility": 10.36231884057971,
+            "weather__hourly__pressure": 1013.2463768115942,
+            "weather__hourly__cloudcover": 23.07246376811594
+        },
+        "12_14": {
+            "weather__hourly__windspeedKmph": 11.385714285714286,
+            "weather__hourly__precipMM": 0.3,
+            "weather__hourly__humidity": 35.3,
+            "weather__hourly__visibility": 10.028571428571428,
+            "weather__hourly__pressure": 1012.8428571428572,
+            "weather__hourly__cloudcover": 19.62857142857143
+        },
+        "12_15": {
+            "weather__hourly__windspeedKmph": 11.791304347826086,
+            "weather__hourly__precipMM": 0.1565217391304348,
+            "weather__hourly__humidity": 37.947826086956525,
+            "weather__hourly__visibility": 10.139130434782608,
+            "weather__hourly__pressure": 1011.7739130434783,
+            "weather__hourly__cloudcover": 21.782608695652176
+        },
+        "12_16": {
+            "weather__hourly__windspeedKmph": 13.8,
+            "weather__hourly__precipMM": 0.12631578947368421,
+            "weather__hourly__humidity": 46.48421052631579,
+            "weather__hourly__visibility": 10.136842105263158,
+            "weather__hourly__pressure": 1011.3052631578947,
+            "weather__hourly__cloudcover": 31.8
+        },
+        "12_17": {
+            "weather__hourly__windspeedKmph": 13.363636363636363,
+            "weather__hourly__precipMM": 0.1409090909090909,
+            "weather__hourly__humidity": 45.472727272727276,
+            "weather__hourly__visibility": 10.24090909090909,
+            "weather__hourly__pressure": 1011.209090909091,
+            "weather__hourly__cloudcover": 29.854545454545455
+        },
+        "12_18": {
+            "weather__hourly__windspeedKmph": 14.037267080745341,
+            "weather__hourly__precipMM": 0.35403726708074534,
+            "weather__hourly__humidity": 59.87577639751553,
+            "weather__hourly__visibility": 9.968944099378882,
+            "weather__hourly__pressure": 1012.0,
+            "weather__hourly__cloudcover": 32.683229813664596
+        },
+        "12_19": {
+            "weather__hourly__windspeedKmph": 13.601694915254237,
+            "weather__hourly__precipMM": 0.3474576271186441,
+            "weather__hourly__humidity": 58.016949152542374,
+            "weather__hourly__visibility": 10.033898305084746,
+            "weather__hourly__pressure": 1012.1779661016949,
+            "weather__hourly__cloudcover": 32.07627118644068
+        },
+        "12_20": {
+            "weather__hourly__windspeedKmph": 11.34840425531915,
+            "weather__hourly__precipMM": 0.30319148936170215,
+            "weather__hourly__humidity": 51.6063829787234,
+            "weather__hourly__visibility": 10.13031914893617,
+            "weather__hourly__pressure": 1012.6595744680851,
+            "weather__hourly__cloudcover": 24.22872340425532
+        },
+        "12_21": {
+            "weather__hourly__windspeedKmph": 12.683076923076923,
+            "weather__hourly__precipMM": 0.4307692307692308,
+            "weather__hourly__humidity": 64.79076923076923,
+            "weather__hourly__visibility": 10.046153846153846,
+            "weather__hourly__pressure": 1013.8307692307692,
+            "weather__hourly__cloudcover": 29.209230769230768
+        },
+        "12_22": {
+            "weather__hourly__windspeedKmph": 13.56875,
+            "weather__hourly__precipMM": 0.43125,
+            "weather__hourly__humidity": 68.74375,
+            "weather__hourly__visibility": 10.025,
+            "weather__hourly__pressure": 1013.875,
+            "weather__hourly__cloudcover": 33.46875
+        },
+        "12_23": {
+            "weather__hourly__windspeedKmph": 14.204188481675393,
+            "weather__hourly__precipMM": 0.47643979057591623,
+            "weather__hourly__humidity": 73.85340314136126,
+            "weather__hourly__visibility": 10.057591623036648,
+            "weather__hourly__pressure": 1013.8534031413612,
+            "weather__hourly__cloudcover": 37.05235602094241
+        }
+    },
+    "meta": {
+        "airports": [
+            "BLR",
+            "BOM",
+            "CCU",
+            "DEL"
+        ],
+        "airlines": [
+            "Air Asia",
+            "Air India",
+            "Go Air",
+            "Indigo",
+            "SpiceJet",
+            "Spicejet",
+            "Vistara"
+        ],
+        "weather_desc": "Partly cloudy"
+    }
+}
